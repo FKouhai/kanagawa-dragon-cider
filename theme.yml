@@ -9,3 +9,6 @@ stylesheets:
   - file: kanagawabones.css
     name: kanagawa-bones
     description: Theme based on the kanagawa bones color scheme
+  - file: kanagawa-aqua.css
+    name: kanagawa-aqua
+    description: Theme based on kanagawa with aqua colors from ghostty
