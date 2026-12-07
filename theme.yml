@@ -12,3 +12,9 @@ stylesheets:
   - file: kanagawa-aqua.css
     name: kanagawa-aqua
     description: Theme based on kanagawa with aqua colors from ghostty
+  - file: kanoxo-wave.css
+    name: kanoxo-wave
+    description: Theme based on the kanoxo wave color scheme
+  - file: kanoxo-dragon.css
+    name: kanoxo-dragon
+    description: Theme based on the kanoxo dragon color scheme
